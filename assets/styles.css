@@ -1,6 +1,6 @@
 /* SmallNetworks: shared styles
    Design idea: Melbourne wayfinding. Cobalt from the logo, signal yellow, deep navy ink.
-   Headlines: Plus Jakarta Sans. Reading text: Inter. */
+   Headlines: Bricolage Grotesque (see the last layer). Reading text: Inter. */
 
 :root {
   --cobalt: #0559fc;
@@ -691,4 +691,140 @@ h2.big, .sec-head h2, .why h2, .split h2 { font-size: clamp(1.9rem, 3.6vw, 3rem)
   .cta .wrap { padding: 44px 26px; border-radius: 26px; }
   .pmedia .plate { margin: -40px 14px 0; padding: 22px 22px 20px; }
   .form { padding: 28px 22px; }
+}
+
+/* =====================================================================
+   Bright and friendly local (December 2026 redesign).
+   Big rounded colour blocks: signal-yellow heroes and calls to action,
+   a cobalt services band, soft ice cards. Headlines: Bricolage Grotesque.
+   Everything below overrides the rules above on purpose.
+   ===================================================================== */
+:root {
+  --disp: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
+  --ink: #0b1640;
+  --text: #0b1640;
+  --muted: #45507a;
+  --line: #dbe4f7;
+  --r-lg: 28px;
+  --r-xl: 36px;
+  --block-pad: clamp(36px, 5vw, 64px);
+}
+h1, h2, h3, h4 { font-stretch: 100%; font-weight: 800; letter-spacing: -0.03em; }
+.brand, .menu > li > a, .tel, .btn, .tlink, .sub b, .sub small, .mpanel a, .chat-label { font-stretch: 100%; }
+.brand { font-weight: 800; font-size: 1.35rem; }
+.site-header { border-bottom-color: transparent; }
+.menu > li > a { font-family: var(--body); font-weight: 500; }
+.menu > li > a:hover, .menu > li > a[aria-current="page"] { background: #fff6d1; }
+.btn { font-weight: 700; }
+.btn-primary { box-shadow: none; }
+.btn-yellow { box-shadow: none; }
+
+/* Heroes become a rounded yellow block */
+.hero, .phero { background: #fff; padding: 8px 0 0; }
+.hero .wm, .phero .wm { display: none; }
+.hero-grid, .phero .wrap { background: var(--signal); border-radius: var(--r-xl); padding: var(--block-pad); }
+.hero-grid { padding-bottom: calc(var(--block-pad) + 72px); }
+.phero .wrap, .phero.solo .wrap { padding: var(--block-pad); }
+.hero h1 { font-size: clamp(2.6rem, 5.6vw, 5.4rem); line-height: 0.95; letter-spacing: -0.035em; }
+.hero h1 span:last-child { color: var(--ink); }
+.hero h1 span:last-child::after { content: ""; display: block; width: 2.2em; height: 0.14em; margin-top: 0.12em; border-radius: 99px; background: var(--cobalt); }
+.phero h1 { font-size: clamp(2.2rem, 4.4vw, 4rem); line-height: 0.98; }
+.lead, .callnote, .crumb { color: #2a2a1a; }
+.callnote a, .crumb a { color: var(--ink); }
+.hero .btn-yellow, .phero .btn-yellow { background: var(--ink); color: #fff; }
+.hero .btn-yellow:hover, .phero .btn-yellow:hover { background: var(--cobalt); }
+.hero .btn-line-w, .phero .btn-line-w { background: #fff; border-color: #fff; color: var(--ink); }
+.hero .btn-line-w:hover, .phero .btn-line-w:hover { border-color: var(--ink); }
+.hero :focus-visible, .phero :focus-visible { outline-color: var(--ink); }
+.hero-photo img { aspect-ratio: 1 / 1; box-shadow: none; }
+.hero-chip { box-shadow: none; }
+.hero-chip.c1 { left: 18px; top: auto; bottom: 18px; }
+.hero-chip.c2 { right: 18px; bottom: auto; top: 18px; }
+.sticker { position: absolute; left: -26px; top: -26px; z-index: 2; display: grid; place-items: center; width: 128px; height: 128px; border-radius: 50%; background: var(--cobalt); color: #fff; text-align: center; font-family: var(--disp); font-weight: 800; font-size: 1.05rem; line-height: 1.05; letter-spacing: -0.01em; transform: rotate(-10deg); box-shadow: 0 14px 30px -14px rgba(5, 89, 252, 0.9); }
+.plate { border: 0; box-shadow: none; border-radius: var(--r-lg); }
+.pmedia img { box-shadow: none; }
+
+/* Service strip floats over the bottom edge of the yellow block */
+.svc-wrap { margin-top: -60px; }
+.svc-chip { border: 2px solid var(--ink); box-shadow: none; border-radius: 999px; padding: 14px 22px 14px 14px; }
+.svc-chip .sp { border-radius: 50%; }
+
+/* Cobalt services band on the homepage */
+.section.blueband { background: var(--cobalt); color: #e4ecff; }
+.section.blueband h2 { color: #fff; }
+.section.blueband .sec-head p { color: #dfe8ff; }
+.blueband .pcard { border: 0; }
+.blueband .pcard:hover { box-shadow: 0 30px 50px -30px rgba(0, 10, 60, 0.7); }
+.pcard { border-radius: var(--r-lg); }
+.pcard .pi { border-radius: 50%; }
+
+/* Customer journey as friendly cards */
+.section.route .journey { gap: 20px; }
+.section.route .journey::before, .section.route .stn::after { display: none; }
+.section.route .stn { padding: 32px; border-radius: var(--r-lg); background: var(--ice); }
+.section.route .stn::before { position: static; display: grid; place-items: center; margin-bottom: 20px; width: 48px; height: 48px; border: 0; background: var(--cobalt); color: #fff; font-family: var(--disp); font-weight: 800; font-size: 1.2rem; }
+.section.route .stn:nth-child(1)::before { content: "1"; }
+.section.route .stn:nth-child(2)::before { content: "2"; }
+.section.route .stn:nth-child(3)::before { content: "3"; }
+.section.route .stn:nth-child(4)::before { content: "4"; background: var(--signal); color: var(--ink); }
+.section.route .stn h3 { font-size: 1.75rem; color: var(--ink); }
+.section.route .stn p { color: var(--muted); }
+.section.route .stn:last-child { background: var(--ink); }
+.section.route .stn:last-child h3 { color: #fff; }
+.section.route .stn:last-child p { color: #c9d0ea; }
+.section.route .chip { background: #fff; }
+.section.route .stn:last-child .chip { background: var(--signal); }
+
+/* Steps, blocks, lists: rounded and outlined */
+.step { border-radius: var(--r-lg); }
+.sn { font-family: var(--disp); }
+.blk { border: 2px solid var(--ink); border-radius: 24px; }
+.section.navy .blk { border-color: rgba(255, 255, 255, 0.3); }
+.why .dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.why .dl > div { display: block; padding: 24px; border: 2px solid var(--ink); border-radius: 24px; }
+.why .dl dt { margin-bottom: 6px; }
+.section.navy { border-radius: var(--r-xl); width: min(1320px, 100% - 32px); margin-inline: auto; }
+.faq details { border: 2px solid var(--ink); border-radius: 24px; }
+.faq details[open] { background: #fff6d1; border-color: var(--ink); }
+.offer, .price, .post-card { border: 2px solid var(--ink); border-radius: var(--r-lg); }
+.offer.yellow { border-color: var(--ink); }
+.form, .success, .cal-frame { border: 2px solid var(--ink); box-shadow: 8px 8px 0 var(--signal); }
+.book-box { border: 2px solid var(--ink); }
+.field input, .field select, .field textarea { border-radius: 14px; }
+
+/* Call to action: a big yellow block */
+.cta .wrap { background: var(--signal); color: var(--ink); }
+.cta h2 { color: var(--ink); font-stretch: 100%; }
+.cta p, .cta .callnote { color: #2a2a1a; }
+.cta .callnote a { color: var(--ink); }
+.cta .btn-yellow { background: var(--ink); color: #fff; }
+.cta .btn-yellow:hover { background: var(--cobalt); }
+.cta .btn-line-w { background: #fff; border-color: #fff; color: var(--ink); }
+.cta .btn-line-w:hover { background: #fff; border-color: var(--ink); }
+.cta :focus-visible { outline-color: var(--ink); }
+
+/* Footer keeps the deep navy, with rounded top */
+.footer { border-radius: var(--r-xl) var(--r-xl) 0 0; }
+.chat-label { font-family: var(--disp); }
+
+@media (max-width: 1100px) {
+  .section.route .journey { grid-template-columns: repeat(2, 1fr); row-gap: 20px; }
+  .section.route .stn { padding-top: 32px; }
+  .svc-chip { border-radius: 24px; }
+}
+@media (max-width: 720px) {
+  .hero, .phero { padding-top: 4px; }
+  .hero-grid, .phero .wrap, .phero.solo .wrap { padding: 36px 22px; border-radius: 26px; }
+  .hero-grid { padding-bottom: 96px; }
+  .sticker { left: auto; right: -6px; top: -20px; width: 104px; height: 104px; font-size: 0.9rem; }
+  .section.route .journey { grid-template-columns: 1fr; }
+  .section.route .stn { padding: 26px; }
+  .why .dl { grid-template-columns: 1fr; }
+  .section.navy { width: 100%; border-radius: 0; }
+}
+.plate .rlist .tlink { display: inline; margin-top: 0; }
+.why .dl > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 720px) {
+  .hero-chip.c2 { display: none; }
+  .why .dl > div:last-child:nth-child(odd) { grid-column: auto; }
 }

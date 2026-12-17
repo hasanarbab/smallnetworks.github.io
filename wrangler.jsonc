@@ -1,0 +1,10 @@
+// Cloudflare Workers config for smallnetworks.com.au (static site, no build step).
+// The name must match the Worker created in the Cloudflare dashboard.
+{
+  "name": "smallnetworks-github-io",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
