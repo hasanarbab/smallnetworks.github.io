@@ -828,3 +828,14 @@ h1, h2, h3, h4 { font-stretch: 100%; font-weight: 800; letter-spacing: -0.03em; 
   .hero-chip.c2 { display: none; }
   .why .dl > div:last-child:nth-child(odd) { grid-column: auto; }
 }
+
+/* Home hero: "New" link for app development, and a four-chip service strip */
+.hero-new { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px; padding: 6px 16px 6px 6px; background: #fff; border: 2px solid var(--ink); border-radius: 999px; font-family: var(--disp); font-stretch: 100%; font-weight: 700; font-size: 0.98rem; color: var(--ink); transition: transform 0.2s; }
+.hero-new:hover { transform: translateY(-2px); }
+.hero-new b { padding: 4px 11px; border-radius: 999px; background: var(--cobalt); color: #fff; font-size: 0.82rem; letter-spacing: 0.02em; }
+.hero-new svg { flex: none; width: 18px; height: 18px; color: var(--cobalt); }
+.svc-strip.s4 { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.svc-strip.s4 .svc-chip { gap: 12px; padding-right: 18px; }
+.svc-strip.s4 .sarr { display: none; }
+@media (max-width: 1100px) { .svc-strip.s4 { grid-template-columns: repeat(2, 1fr); } .svc-strip.s4 .sarr { display: block; } }
+@media (max-width: 720px) { .svc-strip.s4 { grid-template-columns: 1fr; } .hero-new { font-size: 0.92rem; margin-bottom: 20px; } }
