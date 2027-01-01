@@ -14,6 +14,10 @@
 <meta property="og:description" content="SmallNetworks designs websites, manages social media and improves SEO for Melbourne small businesses. We also build apps and provide computer and network support.">
 <meta property="og:url" content="https://smallnetworks.com.au/">
 <meta property="og:locale" content="en_AU">
+<meta property="og:image" content="https://smallnetworks.com.au/images/photos/hero-owner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -21,39 +25,104 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261226">
+<link rel="stylesheet" href="assets/styles.css?v=20270101">
 <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "SmallNetworks",
-  "legalName": "H ARBAB PTY LTD",
-  "url": "https://smallnetworks.com.au/",
-  "email": "contact@smallnetworks.com.au",
-  "telephone": "+61 414 518 017",
-  "description": "Website design and management, social media management, SEO and app development for Melbourne small businesses, plus computer, software and network support for homes and small businesses.",
-  "areaServed": {
-    "@type": "City",
-    "name": "Melbourne"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Melbourne",
-    "addressRegion": "VIC",
-    "addressCountry": "AU"
-  },
-  "taxID": "81 702 812 824",
-  "sameAs": [
-    "https://www.facebook.com/smallnetworks",
-    "https://www.instagram.com/smallnetworks.au"
-  ],
-  "knowsAbout": [
-    "Website design",
-    "Social media management",
-    "Search engine optimisation",
-    "Mobile app development",
-    "Web app development",
-    "Computer support",
-    "Network installation"
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "name": "SmallNetworks",
+      "legalName": "H ARBAB PTY LTD",
+      "url": "https://smallnetworks.com.au/",
+      "email": "contact@smallnetworks.com.au",
+      "telephone": "+61 414 518 017",
+      "description": "Website design and management, social media management, SEO and app development for Melbourne small businesses, plus computer, software and network support for homes and small businesses.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Melbourne"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Melbourne",
+        "addressRegion": "VIC",
+        "addressCountry": "AU"
+      },
+      "taxID": "81 702 812 824",
+      "sameAs": [
+        "https://www.facebook.com/smallnetworks",
+        "https://www.instagram.com/smallnetworks.au",
+        "https://maps.google.com/?cid=826919653242127687"
+      ],
+      "knowsAbout": [
+        "Website design",
+        "Social media management",
+        "Search engine optimisation",
+        "Mobile app development",
+        "Web app development",
+        "Computer support",
+        "Network installation"
+      ],
+      "@id": "https://smallnetworks.com.au/#business",
+      "logo": "https://smallnetworks.com.au/assets/icon-512.png",
+      "image": "https://smallnetworks.com.au/images/photos/hero-owner.jpg",
+      "slogan": "Get found. Look the part. Win the customer.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SmallNetworks services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website design and management",
+              "url": "https://smallnetworks.com.au/website-design.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social media management",
+              "url": "https://smallnetworks.com.au/social-media.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Search engine optimisation (SEO)",
+              "url": "https://smallnetworks.com.au/seo.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "App development",
+              "url": "https://smallnetworks.com.au/app-development.html"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Computer, software and network support",
+              "url": "https://smallnetworks.com.au/it-support.html"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://smallnetworks.com.au/#website",
+      "name": "SmallNetworks",
+      "url": "https://smallnetworks.com.au/",
+      "inLanguage": "en-AU",
+      "publisher": {
+        "@id": "https://smallnetworks.com.au/#business"
+      }
+    }
   ]
 }</script>
 </head>
@@ -97,12 +166,12 @@
   <div class="wrap hero-grid">
     <div>
       <a class="hero-new" href="app-development.html"><b>New</b><span>We build mobile and web apps</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <h1><span>Get found.</span><span>Look the part.</span><span>Win the customer.</span></h1>
+      <h1><span class="h1-kicker">Website design, SEO and social media for Melbourne small businesses</span><span>Get found.</span><span>Look the part.</span><span>Win the customer.</span></h1>
       <p class="lead">SmallNetworks designs websites, manages social media, improves search results and builds apps for Melbourne small businesses, so more of the right customers find you, trust you and get in touch.</p>
       <div class="btn-row"><a class="btn btn-yellow" href="contact.html">Let’s Talk</a><a class="btn btn-line-w" href="services.html">See our services</a></div>
       <p class="callnote">Prefer a chat? Call <a href="tel:+61414518017">0414 518 017</a> or <a href="book.html">book a meeting</a></p>
     </div>
-    <figure class="hero-photo"><span class="sticker" aria-hidden="true">See it<br>before<br>you pay</span><img src="images/photos/hero-owner.jpg" width="1600" height="1200" alt="A small business owner working on a laptop behind the counter of his cafe" fetchpriority="high"><span class="hero-chip c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Based in Melbourne</span><span class="hero-chip c2"><i class="dot" aria-hidden="true"></i>We reply within one business day</span></figure>
+    <figure class="hero-photo"><span class="sticker" aria-hidden="true">See it<br>before<br>you pay</span><img src="images/photos/hero-owner.jpg" width="1200" height="900" alt="A small business owner working on a laptop behind the counter of his cafe" fetchpriority="high"><span class="hero-chip c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>Based in Melbourne</span><span class="hero-chip c2"><i class="dot" aria-hidden="true"></i>We reply within one business day</span></figure>
   </div>
 </section>
 <div class="svc-wrap"><div class="wrap"><nav class="svc-strip s4" aria-label="Our main services"><a class="svc-chip" href="website-design.html"><span class="sp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span><span><b>Website design</b><small>and ongoing management</small></span><span class="sarr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="svc-chip y" href="social-media.html"><span class="sp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.3 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg></span><span><b>Social media</b><small>management and content</small></span><span class="sarr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="svc-chip n" href="seo.html"><span class="sp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><span><b>SEO</b><small>be found on Google</small></span><span class="sarr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="svc-chip" href="app-development.html"><span class="sp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span><b>App development</b><small>mobile and web apps</small></span><span class="sarr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></nav></div></div>
@@ -123,7 +192,7 @@
 <section class="section blueband">
   <div class="wrap">
     <div class="sec-head"><h2>Three ways we help you grow</h2><p>Each one works well on its own. Together they bring customers in, build trust and keep them coming back.</p></div>
-    <div class="pcards"><a class="pcard" href="website-design.html"><div class="ph"><img src="images/photos/website-design.jpg" width="1600" height="1200" alt="A laptop on a desk showing a clean, modern website layout" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span><h3>Website design and management</h3><p>A fast, good-looking website that turns visitors into enquiries. We design it, build it, and keep it secure and up to date.</p><ul class="rlist"><li>Custom design for your brand</li><li>Built for phones first</li><li>Updates, security and support after launch</li></ul><span class="tlink">See website design</span></div></a><a class="pcard" href="social-media.html"><div class="ph"><img src="images/photos/social-media.jpg" width="1600" height="1200" alt="Hands holding a phone that shows a grid of cafe and food photos" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.3 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg></span><h3>Social media management</h3><p>Regular, on-brand posts and friendly replies, planned a month ahead and without taking over your week.</p><ul class="rlist"><li>A monthly content plan</li><li>Designed posts and captions</li><li>Scheduling, replies and monthly reports</li></ul><span class="tlink">See social media</span></div></a><a class="pcard" href="seo.html"><div class="ph"><img src="images/photos/seo-local.jpg" width="1600" height="1200" alt="A man checking a map on his phone in a Melbourne laneway" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><h3>Search engine optimisation (SEO)</h3><p>Show up when local customers search for what you do. We fix what holds your site back and build the signals Google looks for.</p><ul class="rlist"><li>Google Business Profile and local SEO</li><li>Keyword research and page tuning</li><li>Clear reports in plain English</li></ul><span class="tlink">See SEO</span></div></a></div>
+    <div class="pcards"><a class="pcard" href="website-design.html"><div class="ph"><img src="images/photos/website-design.jpg" width="1200" height="900" alt="A laptop on a desk showing a clean, modern website layout" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span><h3>Website design and management</h3><p>A fast, good-looking website that turns visitors into enquiries. We design it, build it, and keep it secure and up to date.</p><ul class="rlist"><li>Custom design for your brand</li><li>Built for phones first</li><li>Updates, security and support after launch</li></ul><span class="tlink">See website design</span></div></a><a class="pcard" href="social-media.html"><div class="ph"><img src="images/photos/social-media.jpg" width="1200" height="900" alt="Hands holding a phone that shows a grid of cafe and food photos" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.3 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/></svg></span><h3>Social media management</h3><p>Regular, on-brand posts and friendly replies, planned a month ahead and without taking over your week.</p><ul class="rlist"><li>A monthly content plan</li><li>Designed posts and captions</li><li>Scheduling, replies and monthly reports</li></ul><span class="tlink">See social media</span></div></a><a class="pcard" href="seo.html"><div class="ph"><img src="images/photos/seo-local.jpg" width="1200" height="900" alt="A man checking a map on his phone in a Melbourne laneway" loading="lazy"></div><div class="pb"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span><h3>Search engine optimisation (SEO)</h3><p>Show up when local customers search for what you do. We fix what holds your site back and build the signals Google looks for.</p><ul class="rlist"><li>Google Business Profile and local SEO</li><li>Keyword research and page tuning</li><li>Clear reports in plain English</li></ul><span class="tlink">See SEO</span></div></a></div>
   </div>
 </section>
 
@@ -163,7 +232,7 @@
   </div></section>
 
 <section class="section tight"><div class="wrap it-split">
-  <figure class="ph"><img src="images/photos/it-support.jpg" width="1600" height="1200" alt="A man setting up a Wi-Fi router and laptop in a home office" loading="lazy"></figure>
+  <figure class="ph"><img src="images/photos/it-support.jpg" width="1200" height="900" alt="A man setting up a Wi-Fi router and laptop in a home office" loading="lazy"></figure>
   <div><h2 class="h-sm">Need a hand with your computers or Wi-Fi?</h2><p class="lead2">We’re still the people to call for everyday technology, for homes and small businesses across Melbourne.</p>
     <div class="it-grid">
       <div><h3>Computers and software</h3><p>Setup, installs, updates and fixes for slow or stubborn devices.</p></div>

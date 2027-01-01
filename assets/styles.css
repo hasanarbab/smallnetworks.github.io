@@ -839,3 +839,7 @@ h1, h2, h3, h4 { font-stretch: 100%; font-weight: 800; letter-spacing: -0.03em; 
 .svc-strip.s4 .sarr { display: none; }
 @media (max-width: 1100px) { .svc-strip.s4 { grid-template-columns: repeat(2, 1fr); } .svc-strip.s4 .sarr { display: block; } }
 @media (max-width: 720px) { .svc-strip.s4 { grid-template-columns: 1fr; } .hero-new { font-size: 0.92rem; margin-bottom: 20px; } }
+
+/* Jan 2027: keyword line above the home page slogan */
+.hero h1 .h1-kicker { display: block; margin-bottom: 14px; font-family: var(--body); font-stretch: 100%; font-size: clamp(0.98rem, 1.3vw, 1.12rem); font-weight: 600; line-height: 1.4; letter-spacing: 0; color: var(--muted); }
+.hero h1 .h1-kicker::after { content: none; }
